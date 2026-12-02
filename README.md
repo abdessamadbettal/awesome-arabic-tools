@@ -37,6 +37,7 @@ A curated list of modern, high-quality, and reliable digital tools, web applicat
 ## 💻 Development & Open Source
 *Libraries, APIs, and frameworks to help developers build Arabic-supported software.*
 
+- [Arabic on GitHub](https://github.com/alequab/al-arabiya-arabic-on-github) - A tested guide to writing Arabic (RTL) on GitHub, with a Markdown checker and right-to-left picture tools. / *دليل مجرَّب لكتابة العربية على GitHub، مع أداة لفحص ملفات Markdown وأدوات تصنع الصور من اليمين إلى اليسار.*
 - [CAMeL Tools](https://github.com/CAMeL-Lab/camel_tools) - A suite of Arabic natural language processing tools developed by NYU Abu Dhabi.
 - [Codeshot.io](https://codeshot.io) - A free, client-side tool to turn code snippets and developer logs into beautiful, syntax-highlighted images for social media sharing. / *أداة مجانية لتحويل الأكواد البرمجية إلى صور جذابة واحترافية للمشاركة عبر الشبكات الاجتماعية.*
 - [Moment-Hijri](https://github.com/xsoh/moment-hijri) - A Hijri calendar plugin for the popular Moment.js library.
