@@ -26,6 +26,7 @@ A curated list of modern, high-quality, and reliable digital tools, web applicat
 - [Mishkal](https://tahadz.com/mishkal) - Arabic text vocalization and diacritization tool. / *برنامج لتشكيل النصوص العربية.*
 - [Slugme.io](https://slugme.io) - A 100% client-side, zero-latency URL slug generator that natively flattens Arabic text, strips harakat, and outputs search-engine-friendly clean permalinks. / *أداة مجانية بالكامل لإنشاء الروابط الصديقة لمحركات البحث (SEO URL Slugs) تدعم اللغة العربية وتزيل الحركات تلقائياً في المتصفح.*
 - [Wudooh](https://wudooh.app/) - Browser extension that makes reading Arabic text easier and clearer. / *إضافة للمتصفح لتوضيح وتكبير الخط العربي.*
+- [Mufeedo Remove Tashkeel](https://mufeedo-site.github.io/remove-tashkeel/) - Free browser tool that removes Arabic diacritics (tashkeel) from text, with optional tatweel removal and alef unification. / *أداة مجانية في المتصفح لإزالة التشكيل من النص العربي، مع خيار حذف التطويل وتوحيد شكل الألف.*
 
 ## 📄 Career & Productivity
 *Platforms to help Arab professionals build resumes, portfolios, and manage workflows.*
