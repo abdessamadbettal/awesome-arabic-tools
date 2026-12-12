@@ -57,6 +57,7 @@ A curated list of modern, high-quality, and reliable digital tools, web applicat
 
 - [Falah.io](https://falah.io) - A free, open-source Islamic toolkit bundling a Quran explorer, prayer times, Hijri calendar, Qibla finder, and Zakat & inheritance calculators and Quran Card and more. Fully client-side with no ads, accounts, or location tracking. / *مجموعة أدوات إسلامية مجانية ومفتوحة المصدر تضم مصحفاً ومواقيت الصلاة والتقويم الهجري واتجاه القبلة وحاسبات الزكاة والمواريث، تعمل بالكامل في المتصفح دون إعلانات أو تسجيل.*
 - [Hijri Converter](https://www.ummulqura.org.sa/) - Simple tool to convert Gregorian dates to standard Hijri dates.
+- [Piclabs](https://piclabs.app) - 574 free file tools for PDFs, images, text and data that run in the browser, with a full right-to-left Arabic interface. / *أدوات ملفات مجانية تعمل داخل المتصفح بواجهة عربية كاملة من اليمين لليسار.*
 - [QrFast.io](https://qrfast.io) - A zero-tracking, ultra-fast QR code generator. Instantly generate customizable vector QR codes (URLs, location, WhatsApp, or standard vCard profile files) completely client-side. / *مولد رموز استجابة سريعة (QR Code) فائق السرعة ومجاني، يتيح تخصيص الألوان وإضافة الشعارات وتصدير ملفات عالية الجودة دون تتبع أو تسجيل حساب.*
 - [Tafqeet Tool](https://tafqeet.com/) - Convert numbers and currencies into written Arabic text (التفقيط).
 
