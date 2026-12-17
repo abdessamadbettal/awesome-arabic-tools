@@ -32,6 +32,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 - [Mishkal](https://tahadz.com/mishkal) - Arabic text vocalization and diacritization tool. / *برنامج لتشكيل النصوص العربية.*
 - [Slugme.io](https://slugme.io) - URL slug generator that transliterates Arabic, strips harakat, and outputs clean permalinks. / *مولّد روابط صديقة لمحركات البحث يدعم العربية ويزيل الحركات تلقائياً.*
 - [Wudooh](https://wudooh.app/) - Browser extension that makes Arabic text on the web larger and easier to read. / *إضافة للمتصفح لتوضيح وتكبير الخط العربي.*
+- [ArabicTyper](https://www.arabictyper.com/) - Arabic typing practice in the browser on vocalized words, with audio and an on-screen keyboard. / *تمرين على الكتابة بالعربية في المتصفح بكلمات مشكولة، مع الصوت ولوحة مفاتيح على الشاشة.*
 
 ## 📄 Career & Productivity
 
