@@ -30,6 +30,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 - [Arabizi.io](https://arabizi.io/) - Virtual Arabic keyboard that converts Latin-script Arabizi into Arabic as you type, with automatic tashkeel. / *لوحة مفاتيح عربية تحوّل الكتابة بالحروف اللاتينية (عربيزي) إلى العربية مع تشكيل تلقائي.*
 - [Arabizi Translation Guide](https://github.com/abdessamadbettal/Arabizi-Translation-Guide) - Open-source reference for the Arabizi alphabet, dialect variations, and transliteration rules. / *دليل مفتوح المصدر لأبجدية العربيزي حسب اللهجات.*
 - [Mishkal](https://tahadz.com/mishkal) - Arabic text vocalization and diacritization tool. / *برنامج لتشكيل النصوص العربية.*
+- [HumanPen](https://humanpen.net) - AI humanizer that rewrites DOCX and PowerPoint (PPTX) documents in the original language, Arabic included, via a credit-based cloud service (100 free credits on sign-up). / *أداة لإعادة صياغة مستندات DOCX وPPTX بلغة المستند الأصلية، بما فيها العربية، عبر خدمة سحابية بالنقاط (100 نقطة مجانية عند التسجيل).*
 - [Slugme.io](https://slugme.io) - URL slug generator that transliterates Arabic, strips harakat, and outputs clean permalinks. / *مولّد روابط صديقة لمحركات البحث يدعم العربية ويزيل الحركات تلقائياً.*
 - [Wudooh](https://wudooh.app/) - Browser extension that makes Arabic text on the web larger and easier to read. / *إضافة للمتصفح لتوضيح وتكبير الخط العربي.*
 
