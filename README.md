@@ -68,6 +68,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 - [Falah.io](https://falah.io) - Open-source Islamic toolkit: Quran explorer, prayer times, Hijri calendar, Qibla finder, and Zakat calculator. / *مجموعة أدوات إسلامية مفتوحة المصدر: مصحف ومواقيت الصلاة والتقويم الهجري والقبلة والزكاة.*
 - [Hijri Converter](https://www.ummulqura.org.sa/) - Convert Gregorian dates to Umm al-Qura Hijri dates. / *تحويل التاريخ الميلادي إلى الهجري.*
 - [Tafqeet Tool](https://tafqeet.com/) - Convert numbers and currency amounts into written Arabic words. / *تحويل الأرقام والمبالغ إلى كلمات عربية (التفقيط).*
+- [Kirnu](https://getkirnu.com/ar/) - Arabic text, date and money tools, including Hijri age, VAT and Saudi end-of-service calculators. / *أدوات عربية للنصوص والتواريخ والحسابات، منها العمر بالتاريخ الهجري وضريبة القيمة المضافة ومكافأة نهاية الخدمة في السعودية.*
 
 ## 🔗 Related lists
 
