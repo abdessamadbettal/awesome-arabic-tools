@@ -40,6 +40,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 - [Cviya.com](https://cviya.com/ar) - ATS-friendly resume builder with full Arabic and right-to-left support. / *منصة لإنشاء السير الذاتية المتوافقة مع أنظمة ATS بدعم كامل للعربية.*
 - [Hsoub Notes](https://notes.hsoub.com/) - Simple, secure, and fast note-taking app with Arabic support. / *تطبيق عربي لكتابة الملاحظات.*
 - [CarteVisite.io](https://cartevisite.io) - Business card maker in French, aimed at Francophone professionals in the MENA region. / *أداة باللغة الفرنسية لتصميم بطاقات العمل مع رموز QR.*
+-  [Cv4free](https://cv4free.com) - Free Arabic CV builder with ATS-readable PDFs and full right-to-left support. / *منشئ سير ذاتية عربي مجاني بقوالب متوافقة مع أنظمة ATS.*
 
 ## 💻 Development & Open Source
 
