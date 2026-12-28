@@ -51,9 +51,12 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 - [PyArabic](https://pypi.org/project/PyArabic/) - Python library with basic functions for manipulating Arabic text. / *مكتبة بايثون لمعالجة النصوص العربية.*
 - [Quran.com API](https://quran.com/developers) - Free REST API for Quranic text, translations, and audio. / *واجهة برمجية مجانية لنصوص القرآن وترجماته وتلاواته.*
 
+-  [9RouterX](https://github.com/yanstd888/9routerx) - Self-hosted LLM gateway in one Go binary with an Arabic README, routing coding agents across 416 provider entries including free and keyless models. / *بوابة LLM ذاتية الاستضافة في ملف Go تنفيذي واحد مع README بالعربية، توجّه وكلاء البرمجة عبر 416 مدخل مزوّد بما فيها نماذج مجانية وبدون مفتاح.*
+
 ## 🎨 Typography & Design
 
 *Fonts, digital calligraphy tools, and design resources for right-to-left interfaces.*
+
 
 - [Arabify.io](https://arabify.io) - Arabic calligraphy and logo maker with 13 script styles, full diacritics, and PNG or video export. / *استوديو للخط العربي والشعارات بـ 13 خطاً مع تصدير الصور والفيديو.*
 - [ArbFonts](https://arbfonts.com/) - One of the largest directories of free Arabic fonts. / *من أكبر مواقع الخطوط العربية المجانية.*
