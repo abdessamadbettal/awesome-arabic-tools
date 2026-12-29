@@ -50,6 +50,7 @@ Every entry is reviewed against the [inclusion rules](CONTRIBUTING.md#what-gets-
 - [Moment-Hijri](https://github.com/xsoh/moment-hijri) - Hijri calendar plugin for Moment.js. / *إضافة التقويم الهجري لمكتبة Moment.js.*
 - [PyArabic](https://pypi.org/project/PyArabic/) - Python library with basic functions for manipulating Arabic text. / *مكتبة بايثون لمعالجة النصوص العربية.*
 - [Quran.com API](https://quran.com/developers) - Free REST API for Quranic text, translations, and audio. / *واجهة برمجية مجانية لنصوص القرآن وترجماته وتلاواته.*
+- [Arabic on GitHub](https://github.com/alequab/arabic-on-github) - A tested guide to writing Arabic (RTL) on GitHub, with a Markdown checker and right-to-left picture tools. / *دليل مجرَّب لكتابة العربية على GitHub، مع أداة لفحص ملفات Markdown وأدوات تصنع الصور من اليمين إلى اليسار.*
 
 ## 🎨 Typography & Design
 
